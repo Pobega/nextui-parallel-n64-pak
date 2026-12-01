@@ -131,7 +131,7 @@ jobs:
       - name: Build release packages
         run: |
           make package
-          unzip -l dist/N64.pak.zip
+          unzip -l dist/PN64.pak.zip
 
       - name: Create Git Tag (for workflow_dispatch)
         if: startsWith(github.ref, 'refs/tags/') != true
@@ -149,7 +149,7 @@ jobs:
         with:
           tag_name: "v${{ steps.get_version.outputs.VERSION }}"
           name: "v${{ steps.get_version.outputs.VERSION }}"
-          files: dist/N64.pak.zip
+          files: dist/PN64.pak.zip
           generate_release_notes: true
           prerelease: ${{ steps.get_version.outputs.PRERELEASE == 'true' }}
           make_latest: ${{ steps.get_version.outputs.MAKE_LATEST }}

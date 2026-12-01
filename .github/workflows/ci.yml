@@ -40,7 +40,7 @@ jobs:
           path: build/cores/${{ matrix.platform }}/parallel_n64_libretro.so
 
   package:
-    name: Package N64.pak
+    name: Package PN64.pak
     runs-on: ubuntu-24.04
     needs: build-cores
 
@@ -72,10 +72,10 @@ jobs:
       - name: Package pak
         run: |
           make package
-          unzip -l dist/N64.pak.zip
+          unzip -l dist/PN64.pak.zip
 
-      - name: Upload N64.pak.zip artifact
+      - name: Upload PN64.pak.zip artifact
         uses: actions/upload-artifact@v4
         with:
-          name: N64.pak.zip
-          path: dist/N64.pak.zip
+          name: PN64.pak.zip
+          path: dist/PN64.pak.zip

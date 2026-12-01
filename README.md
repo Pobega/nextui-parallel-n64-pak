@@ -1,4 +1,4 @@
-# NextUI Nintendo 64 Pak (`N64.pak`)
+# NextUI Nintendo 64 Pak (`PN64.pak`)
 
 A Nintendo 64 emulator pak for [NextUI](https://github.com/LoveRetro/NextUI) powered by [ParaLLEl N64](https://github.com/libretro/parallel-n64) (`aarch64` Ari64 dynarec + OpenGL ES 3.0) and Minarch hardware-accelerated rendering (`SET_HW_RENDER`).
 
@@ -29,12 +29,12 @@ Supports `tg5040` (TrimUI Smart Pro, TrimUI Brick, TrimUI Brick Pro), `tg5050` (
 ## Installation
 
 ### Manual Installation
-1. Download `N64.pak.zip` from releases or build it from source.
+1. Download `PN64.pak.zip` from releases or build it from source.
 2. Extract the archive into your SD card under your platform's emulator directory:
-   - For TrimUI Smart Pro / Brick / Brick Pro: `/mnt/SDCARD/Emus/tg5040/N64.pak/`
-   - For TrimUI Smart Pro S: `/mnt/SDCARD/Emus/tg5050/N64.pak/`
-   - For Anbernic RG35XX series: `/mnt/SDCARD/Emus/h700/N64.pak/`
-3. Alternatively, extract the unified multi-platform layout directly to `/mnt/SDCARD/Emus/$PLATFORM/N64.pak/`.
+   - For TrimUI Smart Pro / Brick / Brick Pro: `/mnt/SDCARD/Emus/tg5040/PN64.pak/`
+   - For TrimUI Smart Pro S: `/mnt/SDCARD/Emus/tg5050/PN64.pak/`
+   - For Anbernic RG35XX series: `/mnt/SDCARD/Emus/h700/PN64.pak/`
+3. Alternatively, extract the unified multi-platform layout directly to `/mnt/SDCARD/Emus/$PLATFORM/PN64.pak/`.
 
 ---
 
@@ -42,7 +42,7 @@ Supports `tg5040` (TrimUI Smart Pro, TrimUI Brick, TrimUI Brick Pro), `tg5050` (
 
 Place Nintendo 64 ROM images in:
 ```
-/mnt/SDCARD/Roms/Nintendo 64 (N64)/
+/mnt/SDCARD/Roms/Nintendo 64 (PN64)/
 ```
 
 Supported formats:
@@ -105,7 +105,7 @@ The build system uses official LoveRetro cross-compiler toolchains:
 
 ### Build Targets
 ```bash
-# Build tg5040, tg5050, and h700 cores and create dist/N64.pak.zip
+# Build tg5040, tg5050, and h700 cores and create dist/PN64.pak.zip
 make release
 
 # Build a single platform core

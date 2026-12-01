@@ -1,4 +1,4 @@
-PAK_NAME ?= $(shell jq -r .name pak.json 2>/dev/null || echo N64)
+PAK_NAME ?= $(shell jq -r .name pak.json 2>/dev/null || echo PN64)
 PLATFORMS ?= tg5040 tg5050 h700
 
 PARALLEL_N64_REPO ?= https://github.com/libretro/parallel-n64.git
